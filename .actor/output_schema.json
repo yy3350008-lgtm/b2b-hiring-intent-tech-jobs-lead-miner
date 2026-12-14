@@ -1,0 +1,26 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "B2B Hiring-Intent, Tech-Stack & AI Job Board Lead Miner Output",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Scored Hiring-Intent Jobs, Tech Stacks, Salary Bands & SDR Hooks Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "companyLeadsMatrix": {
+      "type": "string",
+      "title": "Aggregated B2B Company Hiring-Intent Leads (COMPANY_HIRING_LEADS.json)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/COMPANY_HIRING_LEADS.json"
+    },
+    "hiringPlaybook": {
+      "type": "string",
+      "title": "Executive Hiring-Signal & SDR Outreach Playbook (HIRING_INTENT_PLAYBOOK.md)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/HIRING_INTENT_PLAYBOOK.md"
+    },
+    "billingTelemetry": {
+      "type": "string",
+      "title": "Pay-Per-Event Billing Telemetry (BILLING_TELEMETRY.json)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/BILLING_TELEMETRY.json"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "title": "B2B Hiring-Intent, Tech-Stack & AI Job Board Lead Miner Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "roleKeywords": {
+      "title": "Target Role / Tech Keywords",
+      "type": "array",
+      "description": "Filter roles or job descriptions by keywords (e.g., AI, Machine Learning, Data Engineer, Platform, Security, Kubernetes, LLM).",
+      "editor": "stringList",
+      "default": [
+        "AI",
+        "Machine Learning",
+        "Data",
+        "Platform"
+      ],
+      "prefill": [
+        "AI",
+        "Machine Learning",
+        "Data",
+        "Platform"
+      ]
+    },
+    "greenhouseBoards": {
+      "title": "Greenhouse ATS Company Slugs",
+      "type": "array",
+      "description": "Funded tech companies' public Greenhouse board slugs to mine live engineering/AI hiring signals from.",
+      "editor": "stringList",
+      "default": [
+        "anthropic",
+        "stripe",
+        "cloudflare",
+        "vercel",
+        "figma"
+      ],
+      "prefill": [
+        "anthropic",
+        "stripe",
+        "cloudflare",
+        "vercel",
+        "figma"
+      ]
+    },
+    "includeRemotive": {
+      "title": "Include Remotive Global Remote Tech Jobs",
+      "type": "boolean",
+      "description": "Query Remotive's public API for remote software, AI, data, and DevOps roles.",
+      "default": true
+    },
+    "includeHackerNewsHiring": {
+      "title": "Include Hacker News 'Who is Hiring?' Direct Founder Posts",
+      "type": "boolean",
+      "description": "Mine direct engineering/founder hiring comments from the latest Ask HN: Who is hiring? thread via HN Algolia API.",
+      "default": true
+    },
+    "maxJobsPerBoard": {
+      "title": "Max Matching Jobs per Company / Source",
+      "type": "integer",
+      "description": "Maximum matching openings retained per company board or feed.",
+      "default": 6,
+      "minimum": 1,
+      "maximum": 100
+    }
+  },
+  "required": [
+    "roleKeywords"
+  ]
+}

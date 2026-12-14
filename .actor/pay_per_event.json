@@ -1,0 +1,12 @@
+{
+  "hiring-signal-job-extracted": {
+    "eventTitle": "Live ATS / Remote Tech Job & Stack Signal Extracted",
+    "eventDescription": "Charged per active job opening extracted, normalized with USD compensation range, remote policy, and 35+ AI/Cloud/Data tech-stack tags ($3.00 per 1,000 job signals).",
+    "eventPriceUsd": 0.003
+  },
+  "company-hiring-lead-enriched": {
+    "eventTitle": "B2B Company Hiring-Intent & Buying-Trigger Profile Enriched",
+    "eventDescription": "Charged per company aggregated with 0-100 B2B SaaS buying-intent score, hiring velocity, detected stack gaps, and tailored SDR outreach hook ($5.00 per 1,000 company leads).",
+    "eventPriceUsd": 0.005
+  }
+}

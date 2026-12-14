@@ -1,0 +1,24 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-hiring-intent-tech-jobs-lead-miner",
+  "title": "B2B Hiring-Intent, Tech-Stack & AI Job Board Lead Miner",
+  "description": "Zero-browser B2B hiring-intent, tech-stack fingerprinter, and live ATS job intelligence miner across Greenhouse funded tech boards, Remotive, and Hacker News Who-is-Hiring. Scores company buying triggers (0-100), normalizes USD salary bands, and generates SDR outreach hooks.",
+  "version": "0.0",
+  "buildTag": "latest",
+  "categories": [
+    "LEAD_GENERATION",
+    "JOBS",
+    "AI",
+    "BUSINESS"
+  ],
+  "minMemoryMbytes": 128,
+  "defaultMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "B2B Hiring-Intent Signals, Tech Stacks, Normalized USD Salaries & SDR Hooks",
+      "transformation": {
+        "fields": [
+          "hiringIntentScore",
+          "company",
+          "jobTitle",
+          "department",
+          "workplaceMode",
+          "location",
+          "salaryMinUsd",
+          "salaryMaxUsd",
+          "detectedTechStack",
+          "sourceChannel",
+          "sdrOutreachHook",
+          "applyUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "hiringIntentScore": {
+            "label": "Buying-Intent (0-100)",
+            "format": "number"
+          },
+          "company": {
+            "label": "Company",
+            "format": "text"
+          },
+          "jobTitle": {
+            "label": "Role Title",
+            "format": "text"
+          },
+          "department": {
+            "label": "Department",
+            "format": "text"
+          },
+          "workplaceMode": {
+            "label": "Work Mode",
+            "format": "text"
+          },
+          "location": {
+            "label": "Location",
+            "format": "text"
+          },
+          "salaryMinUsd": {
+            "label": "Salary Min (USD)",
+            "format": "number"
+          },
+          "salaryMaxUsd": {
+            "label": "Salary Max (USD)",
+            "format": "number"
+          },
+          "detectedTechStack": {
+            "label": "Detected Tech Stack",
+            "format": "array"
+          },
+          "sourceChannel": {
+            "label": "ATS / Source",
+            "format": "text"
+          },
+          "sdrOutreachHook": {
+            "label": "B2B SDR Outreach Hook",
+            "format": "text"
+          },
+          "applyUrl": {
+            "label": "Job / Apply URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}
