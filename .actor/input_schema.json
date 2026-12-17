@@ -59,7 +59,8 @@
       "description": "Maximum matching openings retained per company board or feed.",
       "default": 6,
       "minimum": 1,
-      "maximum": 100
+      "maximum": 100,
+      "prefill": 15
     }
   },
   "required": [
